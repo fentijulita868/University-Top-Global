@@ -1,0 +1,44 @@
+body{
+    background-color: rgb(140, 164, 231);
+}
+
+
+.heading{
+    color: rgb(77, 58, 161);
+
+p{
+    color:blueviolet;
+}
+.kincir-angin{
+    height: 200px;
+    width: auto;
+
+}
+.menu{
+    display: flex;
+    justify-content: center;
+
+}
+
+.container{
+    color:chocolate;
+    margin: 20px;
+}
+
+.text-b{
+    font-size: large;
+}
+
+.text-k{
+    font-size: smal;
+}
+.container{
+    background-color: blue;
+    padding: 40px;
+    text-align: center;
+}
+
+p{
+    padding: 100px 150px 80px;
+}
+}

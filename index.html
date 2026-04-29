@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sintak Day-3</title>
+    <!-- bootstrap css start -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <!-- bootstrap css end -->
+    <style>
+      body {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        min-height: 100vh;
+        font-family: "Inter", sans-serif;
+      }
+      .custom-card-img {
+        height: 200px;
+        object-fit: cover;
+      }
+      .carousel-item img {
+        height: 400px;
+        object-fit: cover;
+        border-radius: 15px;
+      }
+      .glass-nav {
+        background: rgba(255, 255, 255, 0.9) !important;
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      }
+      .modern-card {
+        border-radius: 15px;
+        transition: transform 0.3s ease;
+      }
+      .modern-card:hover {
+        transform: translateY(-5px);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <!-- navbar start -->
+      <nav
+        class="navbar navbar-expand-lg glass-nav sticky-top shadow-sm rounded-bottom-4 mb-4"
+      >
+        <div class="container">
+          <a class="navbar-brand fw-bold text-primary" href="#">Top University</a>
+          <button
+            class="navbar-toggler border-0"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" href="#">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Services</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link dropdown-toggle"
+                  href="#"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                >
+                  Features
+                </a>
+                <ul class="dropdown-menu border-0 shadow">
+                  <li><a class="dropdown-item" href="#">Web Design</a></li>
+                  <li><a class="dropdown-item" href="#">Marketing</a></li>
+                  <li><hr class="dropdown-divider" /></li>
+                  <li><a class="dropdown-item" href="#">Other</a></li>
+                </ul>
+              </li>
+            </ul>
+            <form class="d-flex ms-lg-3" role="search">
+              <input
+                class="form-control rounded-pill me-2 border-0 bg-light"
+                type="search"
+                placeholder="Search..."
+              />
+              <button class="btn btn-primary rounded-pill px-4" type="submit">
+                Search
+              </button>
+            </form>
+          </div>
+        </div>
+      </nav>
+      <!-- navbar end -->
+      <!-- card start -->
+      <div class="row justify-content-center">
+        <div class="col-md-6">
+          <div class="card modern-card border-0 shadow-lg mb-5">
+            <img
+              src="assets/images/Image_1.jpg"
+              class="card-img-top custom-card-img rounded-top-4"
+              alt="..."
+            />
+            <div class="card-body p-4 text-center">
+              <h5 class="card-title fw-bold">Excellence in Education</h5>
+              <p class="card-text text-muted">
+                 Discover top-quality education with world-class facilities and experienced lecturers to support your future.
+              </p>
+              <button class="btn btn-outline-primary rounded-pill px-4">
+                 Explore Campus
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- card end -->
+      <!-- carousel start -->
+      <div
+        id="carouselExampleCaptions"
+        class="carousel slide shadow-lg rounded-4 overflow-hidden mb-5"
+      >
+        <div class="carousel-indicators">
+          <button
+            type="button"
+            data-bs-target="#carouselExampleCaptions"
+            data-bs-slide-to="0"
+            class="active"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#carouselExampleCaptions"
+            data-bs-slide-to="1"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#carouselExampleCaptions"
+            data-bs-slide-to="2"
+          ></button>
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img
+              src="assets/images/image_2.jpg"
+              class="d-block w-100"
+              alt="..."
+            />
+            <div
+              class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded-4 p-3"
+            >
+              <h5 class="fw-bold">Welcome to Top University</h5>
+              <p>Empowering students to achieve academic excellence.</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img
+              src="assets/images/image_3.jpg"
+              class="d-block w-100"
+              alt="..."
+            />
+            <div
+              class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded-4 p-3"
+            >
+              <h5 class="fw-bold">Modern Learning Environment</h5>
+              <p>State-of-the-art facilities for a better learning experience.</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img
+              src="assets/images/image_4.jpg"
+              class="d-block w-100"
+              alt="..."
+            />
+            <div
+              class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded-4 p-3"
+            >
+              <h5 class="fw-bold">Build Your Future</h5>
+              <p>Join us and start your journey toward success.</p>
+            </div>
+          </div>
+        </div>
+        <button
+          class="carousel-control-prev"
+          type="button"
+          data-bs-target="#carouselExampleCaptions"
+          data-bs-slide="prev"
+        >
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button
+          class="carousel-control-next"
+          type="button"
+          data-bs-target="#carouselExampleCaptions"
+          data-bs-slide="next"
+        >
+          <span class="carousel-control-next-icon"></span>
+        </button>
+      </div>
+      <!-- carousel end -->
+      <!-- input group start -->
+      <div class="bg-white p-5 rounded-4 shadow-lg mb-5">
+        <h4 class="fw-bold mb-4 text-center">Student Registration</h4>
+        <form id="contactForm">
+        <div class="input-group mb-4">
+      <span class="input-group-text">@</span>
+      <input type="text" id="username" class="form-control" placeholder="Full Name" />
+       </div>
+        <div class="input-group mb-4">
+          <span
+            class="input-group-text border-0 bg-light rounded-start-pill px-3"
+            >@</span
+          >
+          <input
+            type="text"
+            class="form-control border-0 bg-light rounded-end-pill p-3"
+            placeholder="Username"
+          />
+        </div>
+
+        <div class="input-group mb-4">
+          <input type="email" id="email"
+            class="form-control border-0 bg-light rounded-start-pill p-3"
+            placeholder="Email Address"
+          />
+          <span class="input-group-text border-0 bg-light rounded-end-pill px-3"
+            >@example.com</span
+          >
+        </div>
+
+        <div class="mb-4">
+          <label class="form-label" class="form-label text-muted ms-2"
+            >Full Name</label>
+          <div class="input-group">
+            <span class="input-group-text border-0 bg-light rounded-start-pill px-3"
+              >https://</span
+            >
+            <input
+              type="text"
+              id="portfolio"
+              class="form-control border-0 bg-light rounded-end-pill p-3"
+              id="basic-url"
+              placeholder="yourwebsite.com"
+            />
+          </div>
+        </div>
+
+        <div class="input-group">
+          <span
+            class="input-group-text border-0 bg-light rounded-start-pill px-3"
+            >Message</span>
+          <textarea id="message"
+            class="form-control border-0 bg-light rounded-end-pill p-3"
+            aria-label="With textarea"
+            placeholder="Why do you want to join?"
+          ></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary w-100 rounded-pill">
+      Submit
+    </button>
+  </form>
+      </div>
+      <div id="result" class="mt-4 text-center"></div>
+</div>
+      <!-- input group end -->
+    </div>
+      <!--Tugas Bootstrap start-->
+      <!--accordion start-->
+     <!-- Pastikan Bootstrap CSS & JS sudah di-load -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+<div class="accordion" id="accordionExample">
+
+  <!-- Item 1 -->
+  <div class="accordion-item">
+    <h2 class="accordion-header" id="headingOne">
+      <button 
+        class="accordion-button" 
+        type="button" 
+        data-bs-toggle="collapse" 
+        data-bs-target="#collapseOne" 
+        aria-expanded="true" 
+        aria-controls="collapseOne">
+        Accordion Item #1
+      </button>
+    </h2>
+    <div 
+      id="collapseOne" 
+      class="accordion-collapse collapse show" 
+      aria-labelledby="headingOne" 
+      data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        <strong>Top University</strong> is one of the leading institutions providing high-quality education.
+      </div>
+    </div>
+  </div>
+
+  <!-- Item 2 -->
+  <div class="accordion-item">
+    <h2 class="accordion-header" id="headingTwo">
+      <button 
+        class="accordion-button collapsed" 
+        type="button" 
+        data-bs-toggle="collapse" 
+        data-bs-target="#collapseTwo" 
+        aria-expanded="false" 
+        aria-controls="collapseTwo">
+        Accordion Item #2
+      </button>
+    </h2>
+    <div 
+      id="collapseTwo" 
+      class="accordion-collapse collapse" 
+      aria-labelledby="headingTwo" 
+      data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        <strong>Study Programs</strong> We offer various programs such as Information Technology, Business, and Engineering.
+      </div>
+    </div>
+  </div>
+
+  <!-- Item 3 -->
+  <div class="accordion-item">
+    <h2 class="accordion-header" id="headingThree">
+      <button 
+        class="accordion-button collapsed" 
+        type="button" 
+        data-bs-toggle="collapse" 
+        data-bs-target="#collapseThree" 
+        aria-expanded="false" 
+        aria-controls="collapseThree">
+        Accordion Item #3
+      </button>
+    </h2>
+    <div 
+      id="collapseThree" 
+      class="accordion-collapse collapse" 
+      aria-labelledby="headingThree" 
+      data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        <strong>Contact Information</strong> Get in touch with us for more information about admissions and campus life.
+      </div>
+    </div>
+  </div>
+
+</div>
+<!--arcordion end-->
+    <!--  script bootstrap start -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <script>
+  function tampilPesan() {
+    alert("Welcome To My Website!");
+  }
+  document.querySelector(".btn-outline-primary").onclick = function () {
+    tampilPesan();
+  };
+  document.querySelector(".navbar-brand").innerText = "Top University";
+  document.querySelector(".btn.btn-primary").onclick = function (e) {
+    e.preventDefault();
+
+    let username = document.querySelector(
+      'input[placeholder="Username"]'
+    ).value;
+
+    alert("Halo " + username);
+  };
+</script>
+    <!--  script bootstrap end -->
+  </body>
+</html>
